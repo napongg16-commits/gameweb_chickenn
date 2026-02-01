@@ -1,0 +1,5 @@
+html,body { height:100%; margin:0; background:#111; color:#fff; font-family:sans-serif; }
+canvas { display:block; margin:0 auto; background: linear-gradient(#6aa,#4a8); image-rendering: pixelated; }
+#ui { position:fixed; left:10px; top:10px; z-index:10; }
+#ui div { margin-bottom:6px; }
+.hint { opacity:.8; font-size:13px; }
